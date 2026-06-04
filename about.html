@@ -61,6 +61,55 @@
         h1, h2 {
             color: #990000;
         }
+
+        /* Only for the About photo + bio layout */
+        .about-layout {
+            max-width: 1050px;
+            margin: 0 auto;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .about-layout .profile-photo {
+            flex-shrink: 0;
+            margin-bottom: 0;
+        }
+
+        .bio-text {
+            max-width: 720px;
+            text-align: left;
+            line-height: 1.65;
+            font-size: 16px;
+        }
+
+        .bio-text p {
+            margin-top: 0;
+            margin-bottom: 15px;
+        }
+
+        .bio-text .cv-button-wrapper {
+            text-align: left;
+            margin-top: 18px;
+        }
+
+        @media (max-width: 800px) {
+            .about-layout {
+                flex-direction: column;
+                align-items: center;
+                gap: 25px;
+            }
+
+            .bio-text {
+                max-width: 100%;
+                text-align: left;
+            }
+
+            .bio-text .cv-button-wrapper {
+                text-align: center;
+            }
+        }
     </style>
 </head>
 <body>
@@ -77,45 +126,86 @@
         <a href="other.html">Other Information</a>
     </nav>
 
-    
-   <section id="about" style="text-align: center;">
+    <section id="about" style="text-align: center;">
         <h2>About Me</h2>
-        <!-- Personal Photo -->
-        <img src="AAEA.jpg" alt="Xin Zheng" class="profile-photo">
- <p>Welcome! I’m Xin Zheng, a first-year Ph.D. student in Agricultural, Environmental, and Development Economics (AEDE) at The Ohio State University.</p>
 
-<p>My research interests lie at the intersection of agricultural economics, industrial organization, and applied microeconomics. I am especially interested in agri-food markets and supply chains, including how market structure, policy shocks, environmental changes, and technological innovation shape firm behavior, farmer outcomes, price transmission, supply-chain resilience, and welfare.</p>
+        <div class="about-layout">
+            <!-- Personal Photo -->
+            <img src="AAEA.jpg" alt="Xin Zheng" class="profile-photo">
 
-<p>Methodologically, I am interested in credible empirical research design, causal inference, policy evaluation, and applied econometrics. I aim to study policy-relevant economic mechanisms in agricultural and food markets by combining field knowledge with rigorous applied microeconomic methods.</p>
+            <div class="bio-text">
+                <p>
+                    Welcome! I’m Xin Zheng, a first-year Ph.D. student in Agricultural,
+                    Environmental, and Development Economics (AEDE) at The Ohio State University.
+                </p>
 
-<p>My current interests include agricultural industrial organization, food and agricultural supply chains, natural resource markets, environmental and energy policy, and data-driven approaches to economic analysis.</p>
+                <p>
+                    My research interests lie at the intersection of agricultural economics,
+                    industrial organization, and applied microeconomics. I am especially interested
+                    in agri-food markets and supply chains, including how market structure, policy
+                    shocks, environmental changes, and technological innovation shape firm behavior,
+                    farmer outcomes, price transmission, supply-chain resilience, and welfare.
+                </p>
 
-<p>Beyond research, I enjoy coordinating complex projects, building collaborations, and translating ideas into executable research plans.</p>
+                <p>
+                    Methodologically, I am interested in credible empirical research design,
+                    causal inference, policy evaluation, and applied econometrics. I aim to study
+                    policy-relevant economic mechanisms in agricultural and food markets by combining
+                    field knowledge with rigorous applied microeconomic methods.
+                </p>
 
-<p>Outside academia, I am an amateur pianist and composer, and I enjoy exploring creativity through music.</p>
-        <p>My Github: <a href="https://github.com/Casey68Z" target="_blank">https://github.com/Casey68Z</a></p>
-        <p>My LinkedIn: <a href="https://www.linkedin.com/in/xin-zheng-b6865919a/" target="_blank">https://www.linkedin.com/in/xin-zheng-b6865919a/</a></p>
-<!-- CV Button -->
-<p style="text-align: center;">
-  <a href="https://drive.google.com/file/d/1yIlQQUY2gd1bVD5OE9TvnXJ6EqSm63ar/view?usp=sharing"
-     target="_blank"
-     style="display: inline-block; background-color: #c5050c; color: white;
-            padding: 10px 20px; text-align: center; text-decoration: none;
-            font-size: 16px; border-radius: 6px;">
-    📄 View My CV
-  </a>
-</p>
-   
-   </section>
+                <p>
+                    My current interests include agricultural industrial organization, food and
+                    agricultural supply chains, natural resource markets, environmental and energy
+                    policy, and data-driven approaches to economic analysis.
+                </p>
+
+                <p>
+                    Beyond research, I enjoy coordinating complex projects, building collaborations,
+                    and translating ideas into executable research plans.
+                </p>
+
+                <p>
+                    Outside academia, I am an amateur pianist and composer, and I enjoy exploring
+                    creativity through music.
+                </p>
+
+                <p>
+                    My Github:
+                    <a href="https://github.com/Casey68Z" target="_blank">
+                        https://github.com/Casey68Z
+                    </a>
+                </p>
+
+                <p>
+                    My LinkedIn:
+                    <a href="https://www.linkedin.com/in/xin-zheng-b6865919a/" target="_blank">
+                        https://www.linkedin.com/in/xin-zheng-b6865919a/
+                    </a>
+                </p>
+
+                <!-- CV Button -->
+                <p class="cv-button-wrapper">
+                    <a href="https://drive.google.com/file/d/1yIlQQUY2gd1bVD5OE9TvnXJ6EqSm63ar/view?usp=sharing"
+                       target="_blank"
+                       style="display: inline-block; background-color: #c5050c; color: white;
+                              padding: 10px 20px; text-align: center; text-decoration: none;
+                              font-size: 16px; border-radius: 6px;">
+                        📄 View My CV
+                    </a>
+                </p>
+            </div>
+        </div>
+    </section>
 
     <section id="Education" style="text-align: center;">
-    <h2>Education</h2>
-    <p>First Year Ph.D. Student in Agricultural, Environmental, and Development Economics, The Ohio State University 2025- </p>
-    <p>M.S. in Economics, University of Wisconsin-Madison, 2023-2025</p>
-    <p>B.S. in Economics, University of Liverpool, 2019-2023</p>
-</section>
+        <h2>Education</h2>
+        <p>First Year Ph.D. Student in Agricultural, Environmental, and Development Economics, The Ohio State University 2025- </p>
+        <p>M.S. in Economics, University of Wisconsin-Madison, 2023-2025</p>
+        <p>B.S. in Economics, University of Liverpool, 2019-2023</p>
+    </section>
 
-  <section id="contact" style="text-align: center;">
+    <section id="contact" style="text-align: center;">
         <h2>Contact</h2>
         <p>If you would like to get in touch with me, please reach out via email.</p>
         <p>Email: <a href="mailto:xinzheng.agecon@gmail.com">xinzheng.agecon@gmail.com</a></p>
