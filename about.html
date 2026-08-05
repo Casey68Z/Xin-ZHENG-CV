@@ -1,94 +1,39 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Xin Zheng's Personal Website</title>
+
     <style>
+        * {
+            box-sizing: border-box;
+        }
+
         body {
-            font-family: 'Arial', sans-serif;
             margin: 0;
             padding: 0;
+            font-family: Arial, sans-serif;
+            color: #222222;
             background-color: #ffffff;
-            color: #333333;
         }
 
         header {
-            background-color: #990000; /* Wisconsin red */
-            padding: 20px;
+            padding: 35px 20px;
             text-align: center;
             color: white;
-        }
-
-        nav {
-            display: flex;
-            justify-content: center;
             background-color: #990000;
         }
 
-        nav a {
-            padding: 14px 20px;
-            display: block;
-            color: white;
-            text-decoration: none;
-            text-align: center;
-            font-weight: bold;
-        }
-
-        nav a:hover {
-            background-color: #cc0000; /* Lighter red */
-        }
-
-        section {
-            padding: 20px;
-            text-align: center;
-        }
-
-        footer {
-            background-color: #333;
-            color: white;
-            text-align: center;
-            padding: 10px;
-        }
-
-        .profile-photo {
-            width: 200px;
-            height: auto;
-            border-radius: 50%;
-            margin-bottom: 20px;
-        }
-
-        h1, h2 {
-            color: #990000;
-        }
-
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Xin Zheng's Personal Website</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            color: #222;
-            background-color: #ffffff;
-        }
-
-        header {
-            text-align: center;
-            padding: 35px 20px;
-        }
-
         header h1 {
-            margin-bottom: 10px;
+            margin: 0 0 10px;
+            color: white;
         }
 
         header p {
-            margin-top: 0;
+            margin: 0;
         }
 
         nav {
@@ -96,29 +41,38 @@
             justify-content: center;
             align-items: center;
             flex-wrap: wrap;
-            gap: 45px;
-            padding: 20px;
-            background-color: #a90000;
+            gap: 25px;
+            padding: 18px 20px;
+            background-color: #b30000;
         }
 
         nav a {
+            display: block;
+            padding: 10px 15px;
             color: white;
+            text-align: center;
             text-decoration: none;
             font-size: 17px;
             font-weight: bold;
+            border-radius: 4px;
         }
 
         nav a:hover {
-            text-decoration: underline;
+            background-color: #cc0000;
         }
 
         section {
             padding: 35px 20px;
         }
 
+        h1,
+        h2 {
+            color: #990000;
+        }
+
         section h2 {
             margin-top: 0;
-            color: #a90000;
+            text-align: center;
         }
 
         /* About photo and biography layout */
@@ -131,28 +85,32 @@
             gap: 50px;
         }
 
-        .about-layout .profile-photo {
+        /* Profile photo */
+        .profile-photo {
             width: 250px;
-            height: 380px;
+            height: 320px;
             object-fit: cover;
-            border-radius: 50%;
+            object-position: center top;
+            border-radius: 8px;
             flex: 0 0 auto;
             margin: 0;
         }
 
+        /* Biography */
         .bio-text {
             flex: 1;
             min-width: 0;
             max-width: 720px;
             text-align: left;
-            line-height: 1.65;
             font-size: 16px;
+            line-height: 1.65;
         }
 
         .bio-text p {
             margin: 0 0 16px;
         }
 
+        /* Profile links */
         .profile-links {
             display: flex;
             flex-wrap: wrap;
@@ -169,11 +127,12 @@
             overflow-wrap: anywhere;
         }
 
+        /* CV button */
         .cv-button {
             display: inline-block;
-            background-color: #c5050c;
-            color: white;
             padding: 10px 20px;
+            color: white;
+            background-color: #c5050c;
             text-align: center;
             text-decoration: none;
             font-size: 16px;
@@ -181,7 +140,8 @@
         }
 
         .cv-button:hover {
-            background-color: #a00006;
+            color: white;
+            background-color: #990000;
             text-decoration: none;
         }
 
@@ -191,13 +151,26 @@
         }
 
         footer {
+            padding: 20px;
+            color: white;
+            background-color: #333333;
             text-align: center;
-            padding: 25px 20px;
         }
 
+        footer p {
+            margin: 7px 0;
+        }
+
+        /* Mobile layout */
         @media (max-width: 800px) {
             nav {
-                gap: 18px;
+                gap: 8px;
+                padding: 12px;
+            }
+
+            nav a {
+                padding: 9px 10px;
+                font-size: 15px;
             }
 
             .about-layout {
@@ -207,9 +180,10 @@
                 gap: 25px;
             }
 
-            .about-layout .profile-photo {
+            .profile-photo {
                 width: 220px;
-                height: 330px;
+                height: 280px;
+                border-radius: 8px;
             }
 
             .bio-text {
@@ -242,20 +216,17 @@
     </nav>
 
     <section id="about">
-        <h2 style="text-align: center;">About Me</h2>
+        <h2>About Me</h2>
 
         <div class="about-layout">
 
-            <!-- Personal Photo -->
             <img
-                src="商.jpg"
+                src="AAEA.jpg"
                 alt="Xin Zheng"
                 class="profile-photo"
             >
 
-            <!-- Biography and links -->
             <div class="bio-text">
-
                 <p>
                     Welcome! I’m Xin Zheng, a Ph.D. student in Agricultural,
                     Environmental, and Development Economics (AEDE) at The Ohio State University.
@@ -293,7 +264,6 @@
                 </p>
 
                 <div class="profile-links">
-
                     <p>
                         <strong>GitHub:</strong>
                         <a
@@ -323,10 +293,9 @@
                             target="_blank"
                             rel="noopener noreferrer"
                         >
-                            📄 View My CV
+                            View My CV
                         </a>
                     </p>
-
                 </div>
             </div>
         </div>
