@@ -62,22 +62,87 @@
             color: #990000;
         }
 
-        /* Only for the About photo + bio layout */
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Xin Zheng's Personal Website</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            color: #222;
+            background-color: #ffffff;
+        }
+
+        header {
+            text-align: center;
+            padding: 35px 20px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        header p {
+            margin-top: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 45px;
+            padding: 20px;
+            background-color: #a90000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            padding: 35px 20px;
+        }
+
+        section h2 {
+            margin-top: 0;
+            color: #a90000;
+        }
+
+        /* About photo and biography layout */
         .about-layout {
-            max-width: 1050px;
+            width: min(1100px, 92%);
             margin: 0 auto;
             display: flex;
             align-items: flex-start;
             justify-content: center;
-            gap: 40px;
+            gap: 50px;
         }
 
         .about-layout .profile-photo {
-            flex-shrink: 0;
-            margin-bottom: 0;
+            width: 250px;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 50%;
+            flex: 0 0 auto;
+            margin: 0;
         }
 
         .bio-text {
+            flex: 1;
+            min-width: 0;
             max-width: 720px;
             text-align: left;
             line-height: 1.65;
@@ -85,34 +150,84 @@
         }
 
         .bio-text p {
-            margin-top: 0;
-            margin-bottom: 15px;
+            margin: 0 0 16px;
         }
 
-        .bio-text .cv-button-wrapper {
-            text-align: left;
-            margin-top: 18px;
+        .profile-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 12px 24px;
+            margin-top: 22px;
+        }
+
+        .profile-links p {
+            margin: 0;
+        }
+
+        .profile-links a {
+            overflow-wrap: anywhere;
+        }
+
+        .cv-button {
+            display: inline-block;
+            background-color: #c5050c;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            font-size: 16px;
+            border-radius: 6px;
+        }
+
+        .cv-button:hover {
+            background-color: #a00006;
+            text-decoration: none;
+        }
+
+        #Education,
+        #contact {
+            text-align: center;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px 20px;
         }
 
         @media (max-width: 800px) {
+            nav {
+                gap: 18px;
+            }
+
             .about-layout {
+                width: min(92%, 650px);
                 flex-direction: column;
                 align-items: center;
                 gap: 25px;
             }
 
-            .bio-text {
-                max-width: 100%;
-                text-align: left;
+            .about-layout .profile-photo {
+                width: 220px;
+                height: 330px;
             }
 
-            .bio-text .cv-button-wrapper {
-                text-align: center;
+            .bio-text {
+                width: 100%;
+                max-width: 100%;
+            }
+
+            .profile-links {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
             }
         }
     </style>
 </head>
+
 <body>
+
     <header>
         <h1>Xin Zheng's Personal Website</h1>
         <p>Welcome to my academic and industrial portfolio</p>
@@ -126,95 +241,133 @@
         <a href="other.html">Other Information</a>
     </nav>
 
-    <section id="about" style="text-align: center;">
-        <h2>About Me</h2>
+    <section id="about">
+        <h2 style="text-align: center;">About Me</h2>
 
         <div class="about-layout">
+
             <!-- Personal Photo -->
-            <img src="AAEA.jpg" alt="Xin Zheng" class="profile-photo">
+            <img
+                src="AAEA.jpg"
+                alt="Xin Zheng"
+                class="profile-photo"
+            >
 
-           <div class="bio-text">
-    <p>
-        Welcome! I’m Xin Zheng, a Ph.D. student in Agricultural,
-        Environmental, and Development Economics (AEDE) at The Ohio State University.
-    </p>
-
-    <p>
-        My research interests lie in applied microeconomics and policy evaluation.
-        I am broadly interested in how public policy, market structure, environmental
-        constraints, and technological change shape individual behavior, firm decisions,
-        market outcomes, and welfare.
-    </p>
-
-    <p>
-        My current work focuses on food and agricultural markets, supply-chain resilience,
-        and natural resource allocation. I am also interested in broader applications in
-        public economics, health economics, environmental economics, and empirical
-        industrial organization.
-    </p>
-
-    <p>
-        Methodologically, I am interested in causal inference, applied econometrics,
-        and credible empirical research design. I aim to combine rigorous identification
-        strategies with detailed institutional knowledge to study policy-relevant
-        economic mechanisms.
-    </p>
-
-    <p>
-        Beyond research, I enjoy building collaborations, developing research ideas,
-        and translating broad questions into structured and executable empirical projects.
-    </p>
-
-    <p>
-        Outside academia, I am a pianist and composer, and I enjoy exploring creativity
-        through music.
-    </p>
-</div>
+            <!-- Biography and links -->
+            <div class="bio-text">
 
                 <p>
-                    My Github:
-                    <a href="https://github.com/Casey68Z" target="_blank">
-                        https://github.com/Casey68Z
-                    </a>
+                    Welcome! I’m Xin Zheng, a Ph.D. student in Agricultural,
+                    Environmental, and Development Economics (AEDE) at The Ohio State University.
                 </p>
 
                 <p>
-                    My LinkedIn:
-                    <a href="https://www.linkedin.com/in/xin-zheng-b6865919a/" target="_blank">
-                        https://www.linkedin.com/in/xin-zheng-b6865919a/
-                    </a>
+                    My research interests lie in applied microeconomics and policy evaluation.
+                    I am broadly interested in how public policy, market structure, environmental
+                    constraints, and technological change shape individual behavior, firm decisions,
+                    market outcomes, and welfare.
                 </p>
 
-                <!-- CV Button -->
-                <p class="cv-button-wrapper">
-                    <a href="https://drive.google.com/file/d/1yIlQQUY2gd1bVD5OE9TvnXJ6EqSm63ar/view?usp=sharing"
-                       target="_blank"
-                       style="display: inline-block; background-color: #c5050c; color: white;
-                              padding: 10px 20px; text-align: center; text-decoration: none;
-                              font-size: 16px; border-radius: 6px;">
-                        📄 View My CV
-                    </a>
+                <p>
+                    My current work focuses on food and agricultural markets, supply-chain resilience,
+                    and natural resource allocation. I am also interested in broader applications in
+                    public economics, health economics, environmental economics, and empirical
+                    industrial organization.
                 </p>
+
+                <p>
+                    Methodologically, I am interested in causal inference, applied econometrics,
+                    and credible empirical research design. I aim to combine rigorous identification
+                    strategies with detailed institutional knowledge to study policy-relevant
+                    economic mechanisms.
+                </p>
+
+                <p>
+                    Beyond research, I enjoy building collaborations, developing research ideas,
+                    and translating broad questions into structured and executable empirical projects.
+                </p>
+
+                <p>
+                    Outside academia, I am a pianist and composer, and I enjoy exploring creativity
+                    through music.
+                </p>
+
+                <div class="profile-links">
+
+                    <p>
+                        <strong>GitHub:</strong>
+                        <a
+                            href="https://github.com/Casey68Z"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Casey68Z
+                        </a>
+                    </p>
+
+                    <p>
+                        <strong>LinkedIn:</strong>
+                        <a
+                            href="https://www.linkedin.com/in/xin-zheng-b6865919a/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            Xin Zheng
+                        </a>
+                    </p>
+
+                    <p>
+                        <a
+                            class="cv-button"
+                            href="https://drive.google.com/file/d/1yIlQQUY2gd1bVD5OE9TvnXJ6EqSm63ar/view?usp=sharing"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            📄 View My CV
+                        </a>
+                    </p>
+
+                </div>
             </div>
         </div>
     </section>
 
-    <section id="Education" style="text-align: center;">
+    <section id="Education">
         <h2>Education</h2>
-        <p>Second Year Ph.D. Student in Agricultural, Environmental, and Development Economics, The Ohio State University 2025- </p>
-        <p>M.S. in Economics, University of Wisconsin-Madison, 2023-2025</p>
-        <p>B.S. in Economics, University of Liverpool, 2019-2023</p>
+
+        <p>
+            Ph.D. Student in Agricultural, Environmental, and Development Economics,
+            The Ohio State University, 2025–Present
+        </p>
+
+        <p>
+            M.S. in Economics, University of Wisconsin–Madison, 2023–2025
+        </p>
+
+        <p>
+            B.S. in Economics, University of Liverpool, 2019–2023
+        </p>
     </section>
 
-    <section id="contact" style="text-align: center;">
+    <section id="contact">
         <h2>Contact</h2>
-        <p>If you would like to get in touch with me, please reach out via email.</p>
-        <p>Email: <a href="mailto:xinzheng.agecon@gmail.com">zheng.2760@osu.edu</a></p>
+
+        <p>
+            If you would like to get in touch with me, please reach out via email.
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:zheng.2760@osu.edu">
+                zheng.2760@osu.edu
+            </a>
+        </p>
     </section>
 
-    <footer style="text-align: center;">
-        <p>© 2026 Xin Zheng. All Rights Reserved. </p>
-        <p>If you can believe, all things are possible to him who believes. </p>
+    <footer>
+        <p>© 2026 Xin Zheng. All Rights Reserved.</p>
+        <p>If you can believe, all things are possible to him who believes.</p>
     </footer>
+
 </body>
 </html>
